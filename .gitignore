@@ -1,0 +1,18 @@
+# Compiled object files
+*.o
+
+# Compiled executables
+visualizer_app
+grid_demo
+circle_demo
+
+# OS generated files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Directories potentially created by macos
+Icon
+
+# Temporary files
+*~
