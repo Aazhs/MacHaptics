@@ -25,6 +25,10 @@ If you test this on a newer chip, please open an issue or PR to let us know if i
 2. **`grid_demo`**: Run this from the terminal and drag your mouse around. It creates a "virtual texture" on your screen, firing tiny, crisp haptic bumps every time your cursor crosses an invisible 50-pixel grid.
 3. **`circle_demo`**: A non-interactive terminal demo that mathematically fires haptics in a spiraling outward pattern, increasing in intensity over time.
 
+## Projects Using MacHaptics
+
+- [**NoPad**](https://github.com/Aazhs/NoPad): A menu bar app that aggressively deters you from using your trackpad to encourage a keyboard-only workflow, acting as a "digital shock collar" for your trackpad.
+
 ## How to Build & Run
 
 Clone the repository, then run `make`:

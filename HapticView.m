@@ -89,6 +89,8 @@
 - (void)keyDown:(NSEvent *)event {
     if (event.keyCode == 53) { // ESC key
         [NSApp terminate:nil];
+    } else if (event.keyCode == 12 && (event.modifierFlags & NSEventModifierFlagCommand)) { // Cmd+Q
+        [NSApp terminate:nil];
     } else {
         [super keyDown:event];
     }
